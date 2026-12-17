@@ -116,7 +116,7 @@ When a party has more than one passenger, the assistant works down this ladder. 
 **Guardrails**
 
 - G-1: Never suggest a seat or flight that leaves a child without an adult. This depends on OQ-3.
-- G-2: Never offer a split (S-4) when S-1, S-2 or S-3 is available.
+- G-2: Never offer a split (S-4) when S-1, S-2 or S-3 is available. Split-party calls average 22.4 min and tie up leads (Readout; INT [00:15:53]).
 - G-3: For S-4, link the bookings automatically: write each booking's confirmation number into the other's note, so the party can be found at the gate (INT [00:14:34]).
 - G-4: The assistant never books a split by itself (A-2).
 
